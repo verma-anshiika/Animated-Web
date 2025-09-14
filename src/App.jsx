@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link, Route, Routes } from 'react-router-dom'
-import Home from './pages/home'
+import Home from './pages/Home'
 import Agence from './pages/Agence'
 import Projects from './pages/projects'
 import Navbar from './components/Navigation/navbar'
